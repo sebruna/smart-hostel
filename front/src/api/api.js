@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'VITE_API_URL/api',
+    baseURL: 'https://smart-hostel-frg5.onrender.com/api',
     headers: {
         "Content-Type": "application/json",
     },
