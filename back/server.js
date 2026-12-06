@@ -10,7 +10,6 @@ import allocationRoutes from './routes/allocationRoutes.js';
 import financeRoutes from './routes/financeRoutes.js';
 import securityRoutes from './routes/securityRoutes.js';
 import supportRoutes from './routes/supportRoutes.js';
-import initDataBase from './config/initdb.js';
 
 const app = express();
 
@@ -33,10 +32,8 @@ app.get('/', (req, res) => {
     res.send('Smart Hostel Management System API is running...');
 });
 
-initDataBase();
-
 // Start Server
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => {
+app.listen(PORT, 0,0,0,0, () => {
     console.log(`Server is running on port ${PORT}`);
 });
